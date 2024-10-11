@@ -11,15 +11,23 @@
 
 ## Frameworks
 
-* https://expressjs.com/
+* https://github.com/expressjs/express
 * https://github.com/koajs/koa
 * https://github.com/honojs
-* https://oakserver.org/
+* https://github.com/oakserver/oak
+* https://github.com/hapijs/hapi
+* https://github.com/nestjs/nest
+* https://github.com/fastify/fastify
 * https://github.com/bunsvr/app
-* https://fresh.deno.dev/
+* https://github.com/denoland/fresh
 * https://github.com/mimiMonads/vixeny
 * https://github.com/elysiajs/elysia
 * https://github.com/justinfagnani/zipadee
+* https://github.com/adonisjs/core
+* https://github.com/balderdashy/sails
+* https://github.com/hattipjs/hattip
+* https://github.com/alephjs/aleph.js
+* https://github.com/lumeland/lume
 
 ## Libraries
 
@@ -28,5 +36,7 @@
 
 ## Resources
 
+* https://wintercg.org/
+* https://porffor.dev/
 * https://owasp.org/www-project-secure-headers/#tab=Headers
 * https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html#security-headers
