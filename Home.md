@@ -1,5 +1,14 @@
 ## Runtimes
 
+* https://nodejs.org
+* https://deno.com/
+* https://bun.sh/
+* https://workers.cloudflare.com/
+* https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API
+* https://github.com/uNetworking/uWebSockets.js
+* https://nginx.org/en/docs/njs/
+* https://github.com/holepunchto/bare
+
 ## Frameworks
 
 * https://expressjs.com/
