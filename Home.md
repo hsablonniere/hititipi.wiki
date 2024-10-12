@@ -1,4 +1,4 @@
-## Runtimes
+## JS Runtimes
 
 * https://nodejs.org
 * https://deno.com/
@@ -9,7 +9,7 @@
 * https://nginx.org/en/docs/njs/
 * https://github.com/holepunchto/bare
 
-## Frameworks
+## JS Frameworks
 
 * https://github.com/expressjs/express
 * https://github.com/koajs/koa
@@ -29,14 +29,20 @@
 * https://github.com/alephjs/aleph.js
 * https://github.com/lumeland/lume
 
-## Libraries
+## JS Libraries
 
 * https://github.com/jshttp
 * https://unjs.io
 
-## Resources
+## JS and HTTP Resources
 
 * https://wintercg.org/
 * https://porffor.dev/
 * https://owasp.org/www-project-secure-headers/#tab=Headers
 * https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html#security-headers
+
+## HTTP servers
+
+* https://nginx.org/en/
+* https://httpd.apache.org/
+* https://caddyserver.com/
