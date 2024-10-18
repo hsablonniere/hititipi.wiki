@@ -33,6 +33,8 @@ Here's what we can find in a standard Request and when it's useless when receive
 
 ## Response
 
+Here's what we can find in a standard Response and when it's useless when sent by a server:
+
 * constructor
   * ✅ [Blob](https://developer.mozilla.org/en-US/docs/Web/API/Blob)
   * ✅ [ArrayBuffer](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/ArrayBuffer)
