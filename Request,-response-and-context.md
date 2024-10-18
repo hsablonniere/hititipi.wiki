@@ -1,5 +1,35 @@
 # Request, response and context
 
+## Request
+
+Here's what we can find in a standard Request and when it's useless when received by a server:
+
+* properties
+  * ✅ [body](https://developer.mozilla.org/en-US/docs/Web/API/Request/body)
+  * 😐 [bodyUsed](https://developer.mozilla.org/en-US/docs/Web/API/Request/bodyUsed)
+  * ❌ [cache](https://developer.mozilla.org/en-US/docs/Web/API/Request/cache)
+  * ❌ [credentials](https://developer.mozilla.org/en-US/docs/Web/API/Request/credentials)
+  * ❌ [destination](https://developer.mozilla.org/en-US/docs/Web/API/Request/destination)
+  * ✅ [headers](https://developer.mozilla.org/en-US/docs/Web/API/Request/headers)
+  * ❌ [integrity](https://developer.mozilla.org/en-US/docs/Web/API/Request/integrity)
+  * ❌ [keepalive](https://developer.mozilla.org/en-US/docs/Web/API/Request/keepalive)
+  * ✅ [method](https://developer.mozilla.org/en-US/docs/Web/API/Request/method)
+  * ❌ [mode](https://developer.mozilla.org/en-US/docs/Web/API/Request/mode)
+  * ❌ [redirect](https://developer.mozilla.org/en-US/docs/Web/API/Request/redirect)
+  * ❌ [referrer](https://developer.mozilla.org/en-US/docs/Web/API/Request/referrer)
+  * ❌ [referrerPolicy](https://developer.mozilla.org/en-US/docs/Web/API/Request/referrerPolicy)
+  * ❌ [signal](https://developer.mozilla.org/en-US/docs/Web/API/Request/signal)
+  * ✅ [url](https://developer.mozilla.org/en-US/docs/Web/API/Request/url)
+* methods
+  * ✅ [arrayBuffer()](https://developer.mozilla.org/en-US/docs/Web/API/Request/arrayBuffer)
+  * ✅ [blob()](https://developer.mozilla.org/en-US/docs/Web/API/Request/blob)
+  * ✅ [bytes()](https://developer.mozilla.org/en-US/docs/Web/API/Request/bytes)
+  * 😐 [clone()](https://developer.mozilla.org/en-US/docs/Web/API/Request/clone)
+  * ✅ [formData()](https://developer.mozilla.org/en-US/docs/Web/API/Request/formData)
+  * ✅ [json()](https://developer.mozilla.org/en-US/docs/Web/API/Request/json)
+  * ✅ [text()](https://developer.mozilla.org/en-US/docs/Web/API/Request/text)
+
+
 ## What we need in a context:
 
 * Request
