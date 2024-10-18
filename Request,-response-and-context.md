@@ -1,14 +1,29 @@
-requestTimestamp: Date.now(),
-      requestId: getRandomId(),
-      // requestIps: getRequestIps(nodeRequest.socket.remoteAddress, requestHeaders),
-      // requestHttpVersion: nodeRequest.httpVersionMajor,
-      requestMethod: nodeRequest.method,
-      requestUrl: getRequestUrl(nodeRequest.url ?? '/', requestHeaders),
-      requestHeaders,
-      requestBody: nodeRequest,
-      responseHeaders: new Headers(),
-      // writeEarlyHints(hints) {
-      //   return new Promise((resolve) => {
-      //     nodeResponse.writeEarlyHints(hints, resolve);
-      //   });
-      // },
+# Request, response and context
+
+## What we need in a context:
+
+* Request
+  * a timestamp when the request was received
+  * a random ID (tracing, logs...)
+  * the IPs from the original client (through CDNs)
+  * the HTTP version used by the direct client (not the CDN)
+  * the method
+  * the URL
+    * scheme
+    * host
+    * port
+    * path
+    * search
+  * headers
+  * body
+* Response
+  * status code
+  * headers
+  * body
+  * modification date
+  * etag
+
+## Things that require special handling:
+
+* early hints
+* web sockets
