@@ -4,6 +4,8 @@
 
 Here's what we can find in a standard Request and when it's useless when received by a server:
 
+* constructor
+  * ❌
 * properties
   * ✅ [body](https://developer.mozilla.org/en-US/docs/Web/API/Request/body)
   * 😐 [bodyUsed](https://developer.mozilla.org/en-US/docs/Web/API/Request/bodyUsed)
@@ -29,6 +31,39 @@ Here's what we can find in a standard Request and when it's useless when receive
   * ✅ [json()](https://developer.mozilla.org/en-US/docs/Web/API/Request/json)
   * ✅ [text()](https://developer.mozilla.org/en-US/docs/Web/API/Request/text)
 
+## Response
+
+* constructor
+  * ✅ [Blob](https://developer.mozilla.org/en-US/docs/Web/API/Blob)
+  * ✅ [ArrayBuffer](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/ArrayBuffer)
+  * ✅ [TypedArray](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypedArray)
+  * ✅ [DataView](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DataView)
+  * ✅ [FormData](https://developer.mozilla.org/en-US/docs/Web/API/FormData)
+  * ✅ [ReadableStream](https://developer.mozilla.org/en-US/docs/Web/API/ReadableStream)
+  * ✅ [URLSearchParams](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams)
+  * ✅ [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+* properties
+  * ✅ [body](https://developer.mozilla.org/en-US/docs/Web/API/Response/body)
+  * 😐 [bodyUsed](https://developer.mozilla.org/en-US/docs/Web/API/Response/bodyUsed)
+  * ✅ [headers](https://developer.mozilla.org/en-US/docs/Web/API/Response/headers)
+  * 😐 [ok](https://developer.mozilla.org/en-US/docs/Web/API/Response/ok)
+  * ❌ [redirected](https://developer.mozilla.org/en-US/docs/Web/API/Response/redirected)
+  * ✅ [status](https://developer.mozilla.org/en-US/docs/Web/API/Response/status)
+  * ❌ [statusText](https://developer.mozilla.org/en-US/docs/Web/API/Response/statusText)
+  * ❌ [type](https://developer.mozilla.org/en-US/docs/Web/API/Response/type)
+  * ❌ [url](https://developer.mozilla.org/en-US/docs/Web/API/Response/url)
+* static methods
+  * 😐 [error()](https://developer.mozilla.org/en-US/docs/Web/API/Response/error_static)
+  * ✅ [json()](https://developer.mozilla.org/en-US/docs/Web/API/Response/json_static)
+  * ✅ [redirect()](https://developer.mozilla.org/en-US/docs/Web/API/Response/redirect_static)
+* methods
+  * ❌ [arrayBuffer()](https://developer.mozilla.org/en-US/docs/Web/API/Response/arrayBuffer)
+  * ❌ [blob()](https://developer.mozilla.org/en-US/docs/Web/API/Response/blob)
+  * ❌ [bytes()](https://developer.mozilla.org/en-US/docs/Web/API/Response/bytes)
+  * ❌ [clone()](https://developer.mozilla.org/en-US/docs/Web/API/Response/clone)
+  * ❌ [formData()](https://developer.mozilla.org/en-US/docs/Web/API/Response/formData)
+  * ❌ [json()](https://developer.mozilla.org/en-US/docs/Web/API/Response/json)
+  * ❌ [text()](https://developer.mozilla.org/en-US/docs/Web/API/Response/text)
 
 ## What we need in a context:
 
