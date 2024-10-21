@@ -67,6 +67,71 @@ Here's what we can find in a standard Response and when it's useless when sent b
   * ❌ [json()](https://developer.mozilla.org/en-US/docs/Web/API/Response/json)
   * ❌ [text()](https://developer.mozilla.org/en-US/docs/Web/API/Response/text)
 
+## Headers
+
+### Request
+
+* [append()](https://developer.mozilla.org/en-US/docs/Web/API/Headers/append)
+  * ❌ not needed, request headers should be read-only
+* [delete()](https://developer.mozilla.org/en-US/docs/Web/API/Headers/delete)
+  * ❌ not needed, request headers should be read-only
+* [entries()](https://developer.mozilla.org/en-US/docs/Web/API/Headers/entries)
+  * 😐 maybe but is it fast?
+* [forEach()](https://developer.mozilla.org/en-US/docs/Web/API/Headers/forEach)
+  * 😐 maybe but is it fast?
+* [get()](https://developer.mozilla.org/en-US/docs/Web/API/Headers/get)
+  * ✅ yes of course
+* [getSetCookie()](https://developer.mozilla.org/en-US/docs/Web/API/Headers/getSetCookie)
+  * ❌ `set-cookie` is a response header, it feels weird to have this for requests
+* [has()](https://developer.mozilla.org/en-US/docs/Web/API/Headers/has)
+  * ✅ yes, maybe
+* [keys()](https://developer.mozilla.org/en-US/docs/Web/API/Headers/keys)
+  * 😐 entries and/or forEach should be enough
+* [set()](https://developer.mozilla.org/en-US/docs/Web/API/Headers/set)
+  * ❌ not needed, request headers should be read-only
+* [values()](https://developer.mozilla.org/en-US/docs/Web/API/Headers/values)
+  * 😐 entries and/or forEach should be enough
+
+Ideas to add:
+
+* `getNumber()` to get a request header value as a `number`
+* `getDate()` to get a request header value as a `date`
+
+### Response
+
+* [append()](https://developer.mozilla.org/en-US/docs/Web/API/Headers/append)
+  * 😐 do we really need this? apart from `set-cookie`, I don't see how
+* [delete()](https://developer.mozilla.org/en-US/docs/Web/API/Headers/delete)
+  * ✅ yes of course
+* [entries()](https://developer.mozilla.org/en-US/docs/Web/API/Headers/entries)
+  * 😐 maybe but is it fast?
+* [forEach()](https://developer.mozilla.org/en-US/docs/Web/API/Headers/forEach)
+  * 😐 maybe but is it fast?
+* [get()](https://developer.mozilla.org/en-US/docs/Web/API/Headers/get)
+  * ✅ yes of course
+* [getSetCookie()](https://developer.mozilla.org/en-US/docs/Web/API/Headers/getSetCookie)
+  * ✅ yes, maybe
+* [has()](https://developer.mozilla.org/en-US/docs/Web/API/Headers/has)
+  * ✅ yes of course
+* [keys()](https://developer.mozilla.org/en-US/docs/Web/API/Headers/keys)
+  * 😐 entries and/or forEach should be enough
+* [set()](https://developer.mozilla.org/en-US/docs/Web/API/Headers/set)
+  * ✅ yes of course
+* [values()](https://developer.mozilla.org/en-US/docs/Web/API/Headers/values)
+  * 😐 entries and/or forEach should be enough
+
+Ideas to add:
+
+* `getNumber()` to get a response header value as a `number`
+* `getDate()` to get a response header value as a `date`
+* `set()`
+  * should delete when the value is undefined or null
+  * should append when the name is `set-cookie`
+* `setNumber()` to set a response header value as a `number`
+* `setDate()` to set a response header value as a `date`
+* `deleteMany()` with a regex
+* `deleteAllExcept()` with an array of headers to keep
+
 ## What we need in a context:
 
 * Request
