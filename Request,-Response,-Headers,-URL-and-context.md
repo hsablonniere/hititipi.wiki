@@ -132,6 +132,39 @@ Ideas to add:
 * `deleteMany()` with a regex
 * `deleteAllExcept()` with an array of headers to keep
 
+## URL
+
+* [hash](https://developer.mozilla.org/en-US/docs/Web/API/URL/hash)
+  * ❌ Not received by the server
+* [host](https://developer.mozilla.org/en-US/docs/Web/API/URL/host)
+  * ✅ Yes `hostname:port`
+  * Easily accessible on request header `host`
+  * Should be combined with `x-forwarded-host`
+* [hostname](https://developer.mozilla.org/en-US/docs/Web/API/URL/hostname)
+  * 😐 Maybe
+  * Can be guessed from request header `host`
+* [href](https://developer.mozilla.org/en-US/docs/Web/API/URL/href)
+  * ❌ Not really useful
+* [origin](https://developer.mozilla.org/en-US/docs/Web/API/URL/origin)
+  * ❌ Not really useful
+* [password](https://developer.mozilla.org/en-US/docs/Web/API/URL/password)
+  * ❌ Does not make much sense for a received request
+* [pathname](https://developer.mozilla.org/en-US/docs/Web/API/URL/pathname)
+  * ✅ Yes
+* [port](https://developer.mozilla.org/en-US/docs/Web/API/URL/port)
+  * 😐 Maybe
+  * Can be guessed from request header `host`
+* [protocol](https://developer.mozilla.org/en-US/docs/Web/API/URL/protocol)
+  * ✅ Yes
+  * Can be guessed with `req.connection.encrypted`
+  * Should be combined with `x-forwarded-host`
+* [search](https://developer.mozilla.org/en-US/docs/Web/API/URL/search)
+  * ❌ Search params is enough
+* [searchParams](https://developer.mozilla.org/en-US/docs/Web/API/URL/searchParams)
+  * ✅ Yes
+* [username](https://developer.mozilla.org/en-US/docs/Web/API/URL/username)
+  * ❌ Does not make much sense for a received request
+
 ## What we need in a context:
 
 * Request
@@ -142,7 +175,7 @@ Ideas to add:
   * the method
   * the URL
     * scheme
-    * host
+    * hostname
     * port
     * path
     * search
