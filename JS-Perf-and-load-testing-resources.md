@@ -3,6 +3,13 @@
 * https://www.youtube.com/watch?v=g-6Ig8k6Nzc
 * https://www.youtube.com/watch?v=x3SG71Ut2tA
 * https://www.youtube.com/watch?v=gltzZjKYK1I
+* https://youtu.be/xckH5s3UuX4?si=4cv1DGtGmQ6rMjte
+* https://youtu.be/m9cTaYI95Zc?si=9IGdHZJeKVRDgM6U
+* https://youtu.be/ip51Y5v3WLk?si=bh0SAVyBzO7W9hF_
+* https://youtu.be/480JL_WuMt0?si=hjhSOulbAJvJV8xO
+* https://youtu.be/1bZxs5J5n3M?si=ne1Y7ORDifcKYU-K
+* https://youtu.be/pzMj_r8jFdk?si=mLs9iuCc-cP9av5E
+* https://youtu.be/GQlgR_69dmI?si=1TzYM49syJPczWf4
 * https://github.com/HdrHistogram/HdrHistogram
 * https://github.com/HdrHistogram/HdrHistogramJS
 * https://jmeter.apache.org/
